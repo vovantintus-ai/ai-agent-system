@@ -1,5 +1,5 @@
 # Deal Hunter — daily digest
 
-_Generated 2026-12-21 05:01 UTC_
+_Generated 2026-12-21 17:46 UTC_
 
 No new under-priced listings cleared the thresholds this run. That is normal on quiet days — the agent will keep watching.
